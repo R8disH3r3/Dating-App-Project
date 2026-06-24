@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="white2">#ABA2A2</color>
+    <color name="white3">#B8DED7D7</color>
+    <color name="black">#FF000000</color>
+    <color name="black2">#151515</color>
+    <color name="black3">#D5121010</color>
+    <color name="black4">#0F0E0E</color>
+    <color name="red">#8E1230</color>
+    <color name="PersianPlum">#6B1F20</color>
+    <color name="Temptress">#DA462022</color>
+    <color name="background_color">#FFF5F5F5</color>
+    <color name="male_selected_color">#69ABE0</color>
+    <color name="male_unselected_color">#FFF4F4F4</color>
+    <color name="female_selected_color">#E47C9F</color>
+    <color name="female_unselected_color">#FFF4F4F4</color>
+</resources>
